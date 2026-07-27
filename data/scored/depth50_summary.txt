@@ -1,0 +1,30 @@
+[load] 5222 queries | 5220 with an alignment hit (2 without) | 113455 reference records
+
+=== family recovery (identical queries) ===
+                         alignment  classifier
+  A seen genus               93.8%       76.5%   (n=3330)
+  B novel genus              64.3%       54.3%   (n=1892)
+  drop A->B                  29.5        22.1  percentage points
+
+=== genus recovery ===
+                         alignment  classifier
+  A seen genus               87.3%       71.7%
+  B novel genus               0.0%        0.0%
+  (both are 0% on B by construction: the correct genus is absent from
+   the reference and from the label space alike)
+
+=== novelty separability on identical queries (AUROC) ===
+  alignment identity     0.887
+  classifier P(family)   0.706
+
+=== conformal flag on each score (alpha=0.05) ===
+  alignment identity
+    false-flag on held-out A :   4.6%  (nominal 5%, n_cal=1665)
+    WRONG novel calls flagged:  68.6%
+    RIGHT novel calls flagged:  44.7%  (enrichment 1.5x)
+  classifier P(family)
+    false-flag on held-out A :   6.1%  (nominal 5%, n_cal=1665)
+    WRONG novel calls flagged:  36.7%
+    RIGHT novel calls flagged:   6.9%  (enrichment 5.3x)
+
+[out] per-query matched table -> depth50_matched.tsv

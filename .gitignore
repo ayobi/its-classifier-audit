@@ -1,0 +1,36 @@
+# fitted classifiers and models: too large, regenerable
+*.pkl
+*.pt
+hitac_tmp*/
+
+# large reference and query FASTAs built from UNITE by the deposited scripts
+align_ref*.fasta
+*_hitac.fasta
+
+# search output
+*.hits
+
+# LaTeX build products
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+texput.log
+
+# scratch
+smoke_*/
+*.bak
+*.fam
+.DS_Store
+__MACOSX/
+
+# query sets and ablation arms: rebuilt by build_pilot_queries.py / build_flank_arms.py
+*_queries.fasta
+arm*.fasta
+
+# reference taxonomy maps: rebuilt by build_align_reference.py
+align_ref*_map.tsv
+
+# manuscript source: added at submission
+manuscript/

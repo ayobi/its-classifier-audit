@@ -1,0 +1,29 @@
+[load] 5222 queries | 5222 with SINTAX output
+
+=== SINTAX family recovery (unfiltered best prediction) ===
+  A seen genus      88.5%   family bootstrap: mean 0.950 median 1.000   (n=3330)
+  B novel genus     63.6%   family bootstrap: mean 0.712 median 0.860   (n=1892)
+  genus recovery: A 80.9%   B 0.0%
+
+=== what the CONVENTIONAL cutoff does (bootstrap >= 0.8) ===
+  A seen genus     withheld   8.9%   accuracy among retained  93.2%
+  B novel genus    withheld  46.1%   accuracy among retained  82.5%
+
+  The seen-genus withholding rate of 8.9% is the field's de facto
+  false-abstention rate at this cutoff. It is a consequence of the data,
+  not a rate that was chosen, and it moves with the cutoff:
+    cutoff 0.50 ->   3.2% of seen-genus families withheld
+    cutoff 0.70 ->   6.9% of seen-genus families withheld
+    cutoff 0.80 ->   8.9% of seen-genus families withheld
+    cutoff 0.90 ->  11.8% of seen-genus families withheld
+    cutoff 0.95 ->  13.7% of seen-genus families withheld
+
+=== conformal flag on the SAME bootstrap score (alpha=0.05) ===
+  false-flag on held-out A :   5.5%  (nominal 5%, n_cal=1665)
+  WRONG novel calls flagged:  64.8%
+  RIGHT novel calls flagged:  17.0%  (enrichment 3.8x)
+
+=== SINTAX bootstrap as a novelty score ===
+  AUROC: 0.785
+
+[out] per-query table -> sintax_its2_perquery.tsv

@@ -1,0 +1,35 @@
+{
+  "total_reads": 5222,
+  "kept": {
+    "total": 2637,
+    "confident": 1392,
+    "ambiguous": 0,
+    "ambiguous_diverted": 0,
+    "partial": 1754
+  },
+  "skipped": {
+    "total": 2585,
+    "by_reason": {
+      "missing_anchors": 2585
+    }
+  },
+  "tblout": {
+    "total_hits": 553403,
+    "anchor_hits": 553403,
+    "stored_topk": 117563,
+    "reads_with_hits": 5222
+  },
+  "params": {
+    "region": "its2",
+    "inc_e": 0.00001,
+    "max_per_anchor": 8,
+    "min_anchor_score": 20.0,
+    "max_anchor_evalue": 0.0001,
+    "min_its1": 50,
+    "max_its1": 1500,
+    "min_its2": 50,
+    "max_its2": 2000,
+    "min_full": 150,
+    "max_full": 4000
+  }
+}

@@ -1,0 +1,24 @@
+[load] full ITS 5222 predictions, ITS2 5222; truth 5222 and 5222
+
+=== label integrity ===
+  full ITS: 562 distinct predicted families, 534 present in family.txt (95.0%)
+  full ITS: 2358 distinct predicted genera, 2358 present in genus.txt (100.0%)
+  ITS2: 695 distinct predicted families, 659 present in family.txt (94.8%)
+  ITS2: 3064 distinct predicted genera, 3064 present in genus.txt (100.0%)
+  per-query table -> refit_its2_fullits_perquery.tsv
+
+=== full ITS (n=5222) ===
+  seen genus   n= 3330  family  67.7%   genus  60.2%
+  novel genus  n= 1892  family  40.1%   genus   0.0%
+  per-query table -> refit_its2_its2_perquery.tsv
+
+=== ITS2 (n=5222) ===
+  seen genus   n= 3330  family  89.2%   genus  82.0%
+  novel genus  n= 1892  family  62.5%   genus   0.0%
+
+--- comparison ---
+  Compare against the alignment and SINTAX figures for whichever reference
+  HiTaC was trained on: 90.1%/66.1% at 16,352 sequences, or 92.3%/67.2%
+  (alignment) and 92.0%/70.3% (SINTAX) at 55,924. ITS2 retention relative
+  to full ITS is the quantity of interest, since the k-mer search methods
+  retain about 96% and the MycoAI models 24-36%.

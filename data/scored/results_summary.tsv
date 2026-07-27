@@ -1,0 +1,11 @@
+locus	method	fam_seen	fam_novel	genus_seen	auroc
+full ITS	SINTAX	92.0	70.3	84.4	0.813
+full ITS	alignment	92.3	67.2	84.3	0.872
+full ITS	MycoAI-BERT	77.9	57.7	67.3	0.688
+full ITS	MycoAI-CNN	76.5	54.3	71.7	0.706
+ITS2	SINTAX	88.5	63.6	80.9	0.785
+ITS2	alignment	88.6	60.5	81.1	0.866
+ITS2	MycoAI-BERT	28.3	18.8	15.4	0.541
+ITS2	MycoAI-CNN	18.5	13.8	8.6	0.503
+full ITS	HiTaC	92.3	71.4	84.8	nan
+ITS2	HiTaC	89.2	62.5	82.0	nan
