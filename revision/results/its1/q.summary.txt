@@ -1,0 +1,29 @@
+ITSx run started at Wed Dec  9 16:35:04 2026.
+-----------------------------------------------------------------
+Number of sequences in input file:       	5222
+Sequences detected as ITS by ITSx:	5215
+  On main strand:         	5214
+  On complementary strand:	1
+Sequences detected as chimeric by ITSx:	0
+ITS sequences by preliminary origin:
+  Alveolates:      	0
+  Amoebozoa:       	0
+  Bacillariophyta: 	0
+  Brown algae:     	0
+  Bryophytes:      	0
+  Euglenozoa:      	0
+  Eustigmatophytes:	0
+  Fungi:           	5215
+  Green algae:     	0
+  Liverworts:      	0
+  Metazoa:         	0
+  Microsporidia:   	0
+  Oomycetes:       	0
+  Prymnesiophytes: 	0
+  Raphidophytes:   	0
+  Red algae:       	0
+  Rhizaria:        	0
+  Synurophyceae:   	0
+  Tracheophyta:    	0
+-----------------------------------------------------------------
+ITSx run finished at Wed Dec  9 16:36:57 2026.

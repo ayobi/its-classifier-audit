@@ -1,0 +1,2 @@
+file	n	median_bp	median_tokens	max_tokens	n_over_window	n_with_its2	n_its2_cut	n_its2_fully_cut	mean_its2_kept	median_bp_per_token
+arms_all.fasta	79980	540.0	115.0	1465	5368	67931	1269	1075	0.9832	4.72

@@ -1,0 +1,6 @@
+published full-ITS reference: 55924 records, 3319 genera, 721 families
+matched records (an ITS2 entry exists): 52981, 3283 genera, 714 families
+dropped (no ITS2 entry): 2943 records; genera lost entirely: 36
+ITS2 length in the matched reference: median 170 bp, min 8, max 1698
+species labels found for 52981 of 52981 records
+train/validation split: 47654 / 5327

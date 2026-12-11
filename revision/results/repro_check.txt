@@ -1,0 +1,10 @@
+Reproduction check against the published per-query results
+
+alignment, full ITS: identity reproduced for 5222/5222 (100.0%), hit family for 5222/5222 (100.0%)
+alignment, ITS2: identity reproduced for 5221/5222 (100.0%), hit family for 5221/5222 (100.0%)
+SINTAX, full ITS: family call reproduced for 5021/5222 (96.2%)
+SINTAX, ITS2: family call reproduced for 5013/5222 (96.0%)
+HiTaC, full-ITS fit, full-ITS queries: family call reproduced for 5221/5222 (100.0%)
+HiTaC, full-ITS fit, ITS2 queries: family call reproduced for 5189/5222 (99.4%)
+HiTaC, ITS2 fit, full-ITS queries: family call reproduced for 5219/5222 (99.9%)
+HiTaC, ITS2 fit, ITS2 queries: family call reproduced for 5222/5222 (100.0%)

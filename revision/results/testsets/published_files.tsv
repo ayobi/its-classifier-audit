@@ -1,0 +1,197 @@
+results/dnabarcoder/
+results/dnabarcoder/test1_prepped.trainset_identified_BLAST.bestmatch
+results/dnabarcoder/test1_prepped.trainset_identified_BLAST.classification
+results/dnabarcoder/test1_prepped.trainset_identified_BLAST.classified
+results/dnabarcoder/test1_prepped.trainset_identified_BLAST.krona.report
+results/dnabarcoder/test2_prepped.trainset_identified_BLAST.bestmatch
+results/dnabarcoder/test2_prepped.trainset_identified_BLAST.classification
+results/dnabarcoder/test2_prepped.trainset_identified_BLAST.classified
+results/dnabarcoder/test2_prepped.trainset_identified_BLAST.krona.report
+results/dnabarcoder/trainset_valid_prepped.trainset_identified_BLAST.bestmatch
+results/dnabarcoder/trainset_valid_prepped.trainset_identified_BLAST.classification
+results/dnabarcoder/trainset_valid_prepped.trainset_identified_BLAST.classified
+results/dnabarcoder/trainset_valid_prepped.trainset_identified_BLAST.krona.report
+results/mycoai/
+results/mycoai/predictions/
+results/mycoai/predictions/MycoAI-multi-BERT-medium-HLS parents inferred.csv
+results/mycoai/predictions/MycoAI-multi-BERT-medium-NoLS parents inferred.csv
+results/mycoai/predictions/MycoAI-multi-BERT-medium-SLS parents inferred.csv
+results/mycoai/predictions/MycoAI-multi-CNN-Vu-HLS parents inferred.csv
+results/mycoai/predictions/MycoAI-multi-CNN-Vu-NoLS parents inferred.csv
+results/mycoai/predictions/MycoAI-multi-CNN-Vu-SLS parents inferred.csv
+results/mycoai/predictions/old/
+results/mycoai/predictions/old/MycoAI-multi LS 0.0 0.0 0.0 0.0 0.0 0.1 parents inferred.csv
+results/mycoai/predictions/old/MycoAI-multi LS 0.02 0.02 0.02 0.02 0.02 0.0 parents inferred.csv
+results/mycoai/predictions/old/test1 MycoAI-multi LS 0.0 0.0 0.0 0.0 0.0 0.1.csv
+results/mycoai/predictions/old/test1 MycoAI-multi LS 0.02 0.02 0.02 0.02 0.02 0.0.csv
+results/mycoai/predictions/old/test1 MycoAI-single LS 0.0 0.0 0.0 0.0 0.0 0.1.csv
+results/mycoai/predictions/old/test1 MycoAI-single LS 0.02 0.02 0.02 0.02 0.02 0.0.csv
+results/mycoai/predictions/old/test2 MycoAI-multi LS 0.0 0.0 0.0 0.0 0.0 0.1.csv
+results/mycoai/predictions/old/test2 MycoAI-multi LS 0.02 0.02 0.02 0.02 0.02 0.0.csv
+results/mycoai/predictions/old/test2 MycoAI-single LS 0.0 0.0 0.0 0.0 0.0 0.1.csv
+results/mycoai/predictions/old/test2 MycoAI-single LS 0.02 0.02 0.02 0.02 0.02 0.0.csv
+results/mycoai/predictions/old/test3 MycoAI-multi LS 0.0 0.0 0.0 0.0 0.0 0.1.csv
+results/mycoai/predictions/old/test3 MycoAI-multi LS 0.02 0.02 0.02 0.02 0.02 0.0.csv
+results/mycoai/predictions/old/test3 MycoAI-single LS 0.0 0.0 0.0 0.0 0.0 0.1.csv
+results/mycoai/predictions/old/test3 MycoAI-single LS 0.02 0.02 0.02 0.02 0.02 0.0.csv
+results/mycoai/predictions/old/trainset_valid MycoAI-multi LS 0.0 0.0 0.0 0.0 0.0 0.1.csv
+results/mycoai/predictions/old/trainset_valid MycoAI-multi LS 0.02 0.02 0.02 0.02 0.02 0.0.csv
+results/mycoai/predictions/old/trainset_valid MycoAI-single LS 0.0 0.0 0.0 0.0 0.0 0.1.csv
+results/mycoai/predictions/old/trainset_valid MycoAI-single LS 0.02 0.02 0.02 0.02 0.02 0.0.csv
+results/mycoai/predictions/test1 MycoAI-multi-BERT-large-HLS.csv
+results/mycoai/predictions/test1 MycoAI-multi-BERT-medium-4mer-HLS.csv
+results/mycoai/predictions/test1 MycoAI-multi-BERT-medium-5mer-HLS.csv
+results/mycoai/predictions/test1 MycoAI-multi-BERT-medium-6mer-HLS.csv
+results/mycoai/predictions/test1 MycoAI-multi-BERT-medium-HLS.csv
+results/mycoai/predictions/test1 MycoAI-multi-BERT-medium-NoLS.csv
+results/mycoai/predictions/test1 MycoAI-multi-BERT-medium-SLS.csv
+results/mycoai/predictions/test1 MycoAI-multi-BERT-small-HLS.csv
+results/mycoai/predictions/test1 MycoAI-multi-CNN-ResNet18-HLS.csv
+results/mycoai/predictions/test1 MycoAI-multi-CNN-ResNet9-HLS.csv
+results/mycoai/predictions/test1 MycoAI-multi-CNN-Vu-HLS.csv
+results/mycoai/predictions/test1 MycoAI-multi-CNN-Vu-NoBN-HLS.csv
+results/mycoai/predictions/test1 MycoAI-multi-CNN-Vu-NoLS.csv
+results/mycoai/predictions/test1 MycoAI-multi-CNN-Vu-SLS.csv
+results/mycoai/predictions/test1 MycoAI-single-BERT-medium-HLS.csv
+results/mycoai/predictions/test1 MycoAI-single-BERT-medium-NoLS.csv
+results/mycoai/predictions/test1 MycoAI-single-BERT-medium-SLS.csv
+results/mycoai/predictions/test1 MycoAI-single-CNN-Vu-HLS.csv
+results/mycoai/predictions/test1 MycoAI-single-CNN-Vu-NoLS.csv
+results/mycoai/predictions/test1 MycoAI-single-CNN-Vu-SLS.csv
+results/mycoai/predictions/test2 MycoAI-multi-BERT-large-HLS.csv
+results/mycoai/predictions/test2 MycoAI-multi-BERT-medium-4mer-HLS.csv
+results/mycoai/predictions/test2 MycoAI-multi-BERT-medium-5mer-HLS.csv
+results/mycoai/predictions/test2 MycoAI-multi-BERT-medium-6mer-HLS.csv
+results/mycoai/predictions/test2 MycoAI-multi-BERT-medium-HLS.csv
+results/mycoai/predictions/test2 MycoAI-multi-BERT-medium-NoLS.csv
+results/mycoai/predictions/test2 MycoAI-multi-BERT-medium-SLS.csv
+results/mycoai/predictions/test2 MycoAI-multi-BERT-small-HLS.csv
+results/mycoai/predictions/test2 MycoAI-multi-CNN-ResNet18-HLS.csv
+results/mycoai/predictions/test2 MycoAI-multi-CNN-ResNet9-HLS.csv
+results/mycoai/predictions/test2 MycoAI-multi-CNN-Vu-HLS.csv
+results/mycoai/predictions/test2 MycoAI-multi-CNN-Vu-NoBN-HLS.csv
+results/mycoai/predictions/test2 MycoAI-multi-CNN-Vu-NoLS.csv
+results/mycoai/predictions/test2 MycoAI-multi-CNN-Vu-SLS.csv
+results/mycoai/predictions/test2 MycoAI-single-BERT-medium-HLS.csv
+results/mycoai/predictions/test2 MycoAI-single-BERT-medium-NoLS.csv
+results/mycoai/predictions/test2 MycoAI-single-BERT-medium-SLS.csv
+results/mycoai/predictions/test2 MycoAI-single-CNN-Vu-HLS.csv
+results/mycoai/predictions/test2 MycoAI-single-CNN-Vu-NoLS.csv
+results/mycoai/predictions/test2 MycoAI-single-CNN-Vu-SLS.csv
+results/mycoai/predictions/trainset_valid MycoAI-multi-BERT-large-HLS.csv
+results/mycoai/predictions/trainset_valid MycoAI-multi-BERT-medium-4mer-HLS.csv
+results/mycoai/predictions/trainset_valid MycoAI-multi-BERT-medium-5mer-HLS.csv
+results/mycoai/predictions/trainset_valid MycoAI-multi-BERT-medium-6mer-HLS.csv
+results/mycoai/predictions/trainset_valid MycoAI-multi-BERT-medium-HLS.csv
+results/mycoai/predictions/trainset_valid MycoAI-multi-BERT-medium-NoLS.csv
+results/mycoai/predictions/trainset_valid MycoAI-multi-BERT-medium-SLS.csv
+results/mycoai/predictions/trainset_valid MycoAI-multi-BERT-small-HLS.csv
+results/mycoai/predictions/trainset_valid MycoAI-multi-CNN-ResNet18-HLS.csv
+results/mycoai/predictions/trainset_valid MycoAI-multi-CNN-ResNet9-HLS.csv
+results/mycoai/predictions/trainset_valid MycoAI-multi-CNN-Vu-HLS.csv
+results/mycoai/predictions/trainset_valid MycoAI-multi-CNN-Vu-NoBN-HLS.csv
+results/mycoai/predictions/trainset_valid MycoAI-multi-CNN-Vu-NoLS.csv
+results/mycoai/predictions/trainset_valid MycoAI-multi-CNN-Vu-SLS.csv
+results/mycoai/predictions/trainset_valid MycoAI-single-BERT-medium-HLS.csv
+results/mycoai/predictions/trainset_valid MycoAI-single-BERT-medium-NoLS.csv
+results/mycoai/predictions/trainset_valid MycoAI-single-BERT-medium-SLS.csv
+results/mycoai/predictions/trainset_valid MycoAI-single-CNN-Vu-HLS.csv
+results/mycoai/predictions/trainset_valid MycoAI-single-CNN-Vu-NoLS.csv
+results/mycoai/predictions/trainset_valid MycoAI-single-CNN-Vu-SLS.csv
+results/mycoai/results/
+results/mycoai/results/MycoAI-multi-BERT-medium-HLS parents inferred.csv
+results/mycoai/results/MycoAI-multi-BERT-medium-NoLS parents inferred.csv
+results/mycoai/results/MycoAI-multi-BERT-medium-SLS parents inferred.csv
+results/mycoai/results/MycoAI-multi-CNN-Vu-HLS parents inferred.csv
+results/mycoai/results/MycoAI-multi-CNN-Vu-NoLS parents inferred.csv
+results/mycoai/results/MycoAI-multi-CNN-Vu-SLS parents inferred.csv
+results/mycoai/results/old/
+results/mycoai/results/old/MycoAI-multi LS 0.0 0.0 0.0 0.0 0.0 0.1 parents inferred.csv
+results/mycoai/results/old/MycoAI-multi LS 0.02 0.02 0.02 0.02 0.02 0.0 parents inferred.csv
+results/mycoai/results/old/test1 MycoAI-multi LS 0.0 0.0 0.0 0.0 0.0 0.1 species report.csv
+results/mycoai/results/old/test1 MycoAI-multi LS 0.0 0.0 0.0 0.0 0.0 0.1.csv
+results/mycoai/results/old/test1 MycoAI-multi LS 0.02 0.02 0.02 0.02 0.02 0.0 species report.csv
+results/mycoai/results/old/test1 MycoAI-multi LS 0.02 0.02 0.02 0.02 0.02 0.0.csv
+results/mycoai/results/old/test1 MycoAI-single LS 0.0 0.0 0.0 0.0 0.0 0.1.csv
+results/mycoai/results/old/test1 MycoAI-single LS 0.02 0.02 0.02 0.02 0.02 0.0 species report.csv
+results/mycoai/results/old/test1 MycoAI-single LS 0.02 0.02 0.02 0.02 0.02 0.0.csv
+results/mycoai/results/old/test2 MycoAI-multi LS 0.0 0.0 0.0 0.0 0.0 0.1 species report.csv
+results/mycoai/results/old/test2 MycoAI-multi LS 0.0 0.0 0.0 0.0 0.0 0.1.csv
+results/mycoai/results/old/test2 MycoAI-multi LS 0.02 0.02 0.02 0.02 0.02 0.0 species report.csv
+results/mycoai/results/old/test2 MycoAI-multi LS 0.02 0.02 0.02 0.02 0.02 0.0.csv
+results/mycoai/results/old/test2 MycoAI-single LS 0.0 0.0 0.0 0.0 0.0 0.1.csv
+results/mycoai/results/old/test2 MycoAI-single LS 0.02 0.02 0.02 0.02 0.02 0.0.csv
+results/mycoai/results/old/trainset_valid MycoAI-multi LS 0.0 0.0 0.0 0.0 0.0 0.1 species report.csv
+results/mycoai/results/old/trainset_valid MycoAI-multi LS 0.0 0.0 0.0 0.0 0.0 0.1.csv
+results/mycoai/results/old/trainset_valid MycoAI-multi LS 0.02 0.02 0.02 0.02 0.02 0.0 species report.csv
+results/mycoai/results/old/trainset_valid MycoAI-multi LS 0.02 0.02 0.02 0.02 0.02 0.0.csv
+results/mycoai/results/old/trainset_valid MycoAI-single LS 0.0 0.0 0.0 0.0 0.0 0.1.csv
+results/mycoai/results/old/trainset_valid MycoAI-single LS 0.02 0.02 0.02 0.02 0.02 0.0.csv
+results/mycoai/results/test1 MycoAI-multi-BERT-large-HLS.csv
+results/mycoai/results/test1 MycoAI-multi-BERT-medium-4mer-HLS.csv
+results/mycoai/results/test1 MycoAI-multi-BERT-medium-5mer-HLS.csv
+results/mycoai/results/test1 MycoAI-multi-BERT-medium-6mer-HLS.csv
+results/mycoai/results/test1 MycoAI-multi-BERT-medium-HLS.csv
+results/mycoai/results/test1 MycoAI-multi-BERT-medium-NoLS.csv
+results/mycoai/results/test1 MycoAI-multi-BERT-medium-SLS.csv
+results/mycoai/results/test1 MycoAI-multi-BERT-small-HLS.csv
+results/mycoai/results/test1 MycoAI-multi-CNN-ResNet18-HLS.csv
+results/mycoai/results/test1 MycoAI-multi-CNN-ResNet9-HLS.csv
+results/mycoai/results/test1 MycoAI-multi-CNN-Vu-HLS.csv
+results/mycoai/results/test1 MycoAI-multi-CNN-Vu-NoBN-HLS.csv
+results/mycoai/results/test1 MycoAI-multi-CNN-Vu-NoLS.csv
+results/mycoai/results/test1 MycoAI-multi-CNN-Vu-SLS.csv
+results/mycoai/results/test1 MycoAI-single-BERT-medium-HLS.csv
+results/mycoai/results/test1 MycoAI-single-BERT-medium-NoLS.csv
+results/mycoai/results/test1 MycoAI-single-BERT-medium-SLS.csv
+results/mycoai/results/test1 MycoAI-single-CNN-Vu-HLS.csv
+results/mycoai/results/test1 MycoAI-single-CNN-Vu-NoLS.csv
+results/mycoai/results/test1 MycoAI-single-CNN-Vu-SLS.csv
+results/mycoai/results/test2 MycoAI-multi-BERT-large-HLS.csv
+results/mycoai/results/test2 MycoAI-multi-BERT-medium-4mer-HLS.csv
+results/mycoai/results/test2 MycoAI-multi-BERT-medium-5mer-HLS.csv
+results/mycoai/results/test2 MycoAI-multi-BERT-medium-6mer-HLS.csv
+results/mycoai/results/test2 MycoAI-multi-BERT-medium-HLS.csv
+results/mycoai/results/test2 MycoAI-multi-BERT-medium-NoLS.csv
+results/mycoai/results/test2 MycoAI-multi-BERT-medium-SLS.csv
+results/mycoai/results/test2 MycoAI-multi-BERT-small-HLS.csv
+results/mycoai/results/test2 MycoAI-multi-CNN-ResNet18-HLS.csv
+results/mycoai/results/test2 MycoAI-multi-CNN-ResNet9-HLS.csv
+results/mycoai/results/test2 MycoAI-multi-CNN-Vu-HLS.csv
+results/mycoai/results/test2 MycoAI-multi-CNN-Vu-NoBN-HLS.csv
+results/mycoai/results/test2 MycoAI-multi-CNN-Vu-NoLS.csv
+results/mycoai/results/test2 MycoAI-multi-CNN-Vu-SLS.csv
+results/mycoai/results/test2 MycoAI-single-BERT-medium-HLS.csv
+results/mycoai/results/test2 MycoAI-single-BERT-medium-NoLS.csv
+results/mycoai/results/test2 MycoAI-single-BERT-medium-SLS.csv
+results/mycoai/results/test2 MycoAI-single-CNN-Vu-HLS.csv
+results/mycoai/results/test2 MycoAI-single-CNN-Vu-NoLS.csv
+results/mycoai/results/test2 MycoAI-single-CNN-Vu-SLS.csv
+results/mycoai/results/trainset_valid MycoAI-multi-BERT-large-HLS.csv
+results/mycoai/results/trainset_valid MycoAI-multi-BERT-medium-4mer-HLS.csv
+results/mycoai/results/trainset_valid MycoAI-multi-BERT-medium-5mer-HLS.csv
+results/mycoai/results/trainset_valid MycoAI-multi-BERT-medium-6mer-HLS.csv
+results/mycoai/results/trainset_valid MycoAI-multi-BERT-medium-HLS.csv
+results/mycoai/results/trainset_valid MycoAI-multi-BERT-medium-NoLS.csv
+results/mycoai/results/trainset_valid MycoAI-multi-BERT-medium-SLS.csv
+results/mycoai/results/trainset_valid MycoAI-multi-BERT-small-HLS.csv
+results/mycoai/results/trainset_valid MycoAI-multi-CNN-ResNet18-HLS.csv
+results/mycoai/results/trainset_valid MycoAI-multi-CNN-ResNet9-HLS.csv
+results/mycoai/results/trainset_valid MycoAI-multi-CNN-Vu-HLS.csv
+results/mycoai/results/trainset_valid MycoAI-multi-CNN-Vu-NoBN-HLS.csv
+results/mycoai/results/trainset_valid MycoAI-multi-CNN-Vu-NoLS.csv
+results/mycoai/results/trainset_valid MycoAI-multi-CNN-Vu-SLS.csv
+results/mycoai/results/trainset_valid MycoAI-single-BERT-medium-HLS.csv
+results/mycoai/results/trainset_valid MycoAI-single-BERT-medium-NoLS.csv
+results/mycoai/results/trainset_valid MycoAI-single-BERT-medium-SLS.csv
+results/mycoai/results/trainset_valid MycoAI-single-CNN-Vu-HLS.csv
+results/mycoai/results/trainset_valid MycoAI-single-CNN-Vu-NoLS.csv
+results/mycoai/results/trainset_valid MycoAI-single-CNN-Vu-SLS.csv
+results/rdp/
+results/rdp/test1.txt
+results/rdp/test2.txt
+results/rdp/test3.txt
+results/rdp/trainset_valid.txt
+results/top50/
+results/top50/top50_classified.xlsx
+results/top50/top50_UNITE_MycoAI_updated.classification.xlsx

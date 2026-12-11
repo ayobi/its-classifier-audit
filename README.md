@@ -97,3 +97,9 @@ dependency constraints rather than being current releases.
 ## License
 
 MIT, see LICENSE.
+
+## Revision (Briefings in Bioinformatics, 2026)
+
+Everything added for the revised manuscript is in [`revision/`](revision/): the kit that
+rebuilt the inputs and ran the new analyses, its per-query results, and the scripts that
+compute every new value in the paper. See `revision/README.md`.

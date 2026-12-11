@@ -1,0 +1,14 @@
+{
+ "arch": "BERT",
+ "device": "cpu",
+ "threads": 16,
+ "batch_size": 64,
+ "peak_rss_gb": 8.43,
+ "sub_records": 640,
+ "sec_per_epoch_sub": 65.01870226860046,
+ "projected_hours_per_epoch": 1.3447922039530757,
+ "projected_hours_total": 67.23961019765379,
+ "epochs": 50,
+ "gpu": null,
+ "gpu_peak_gb": null
+}

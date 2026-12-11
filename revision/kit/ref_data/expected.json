@@ -1,0 +1,15 @@
+{
+  "note": "Sizes of the published harness inputs (BIB-26-2436, sections 2.2 and 2.4-2.5).",
+  "zenodo_unite_record": "13336328",
+  "queries": 5222,
+  "align_ref.fasta": 56327,
+  "align_ref_map.tsv": 56327,
+  "align_ref_its2.fasta": 54108,
+  "align_ref_its2_map.tsv": 54108,
+  "align_ref_sintax.fasta": 55924,
+  "align_ref_its2_sintax.fasta": 53742,
+  "arm1_its2.fasta": 5222,
+  "arm2_padded.fasta": 5222,
+  "arm3_native.fasta": 5222,
+  "arm4_hetero.fasta": 5221
+}

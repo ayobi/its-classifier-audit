@@ -1,0 +1,14 @@
+{
+ "arch": "BERT",
+ "device": "cuda",
+ "threads": 16,
+ "batch_size": 64,
+ "peak_rss_gb": 2.18,
+ "sub_records": 640,
+ "sec_per_epoch_sub": 0.9834384918212891,
+ "projected_hours_per_epoch": 0.01320001534703705,
+ "projected_hours_total": 0.6600007673518525,
+ "epochs": 50,
+ "gpu": "NVIDIA GeForce RTX 5070 Ti",
+ "gpu_peak_gb": 5.85
+}
